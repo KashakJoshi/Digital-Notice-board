@@ -1,0 +1,32 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2865
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 -- Create Database\
+CREATE DATABASE IF NOT EXISTS college_project;\
+USE college_project;\
+\
+-- Users Table\
+CREATE TABLE IF NOT EXISTS users (\
+    id INT AUTO_INCREMENT PRIMARY KEY,\
+    username VARCHAR(50) NOT NULL UNIQUE,\
+    email VARCHAR(100) NOT NULL UNIQUE,\
+    password VARCHAR(255) NOT NULL,\
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP\
+);\
+\
+-- Notices Table\
+CREATE TABLE IF NOT EXISTS notices (\
+    id INT AUTO_INCREMENT PRIMARY KEY,\
+    title VARCHAR(200) NOT NULL,\
+    content TEXT NOT NULL,\
+    category VARCHAR(50) NOT NULL,\
+    user_id INT NOT NULL,\
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,\
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE\
+);\
+}
