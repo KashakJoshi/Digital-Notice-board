@@ -48,19 +48,19 @@
             <h2>Features</h2> 
             <div class="feature-grid"> 
                 <div class="feature-card"> 
-                    <h3>📢 u55357  u56546  Latest Notices</h3> 
+                    <h3>📢 Latest Notices</h3> 
                     <p>Get instant updates on college notices and announcements</p> 
                 </div> 
                 <div class="feature-card"> 
-                    <h3>🎉 u55356  u57235  Events</h3> 
+                    <h3>🎉 Events</h3> 
                     <p>Stay informed about upcoming college events and activities</p> 
                 </div> 
                 <div class="feature-card"> 
-                    <h3>🧾 u55357  u56541  Easy Management</h3> 
+                    <h3>🧾 Easy Management</h3> 
                     <p>Create, edit, and manage notices effortlessly</p> 
                 </div> 
                 <div class="feature-card"> 
-                    <h3>🔒 u55357  u56594  Secure</h3> 
+                    <h3>🔒 Secure</h3> 
                     <p>Your data is protected with industry-standard security</p> 
                 </div> 
             </div> 
